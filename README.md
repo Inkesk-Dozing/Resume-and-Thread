@@ -23,13 +23,13 @@
 The name **Resume & Thread** brings together three core dimensions of the system:
 
 1. **Bespoke Tailoring Craftsmanship (The Needle & Thread)**  
-   Inspired by Savile Row bespoke tailoring. Off-the-rack suits—and generic resumes—never fit properly. A master tailor takes quality raw fabric (your career history), measures the specifications of the occasion (the target job description), and cuts and stitches a custom garment. Resume & Thread applies this bespoke philosophy to career documents: precise, high-craft, and fitted to the role.
+   Inspired by Savile Row bespoke tailoring. Off-the-rack suits, and generic resumes, never fit properly. A master tailor takes quality raw fabric (your career history), measures the specifications of the occasion (the target job description), and cuts and stitches a custom garment. Resume & Thread applies this bespoke philosophy to career documents: precise, high-craft, and fitted to the role.
 
 2. **Concurrency & Local Architecture (Execution Threads)**  
    In systems engineering, a *thread* is the fundamental unit of concurrent CPU/GPU execution. Resume & Thread runs completely locally on your hardware’s native threads. No cloud servers, no third-party API keys, and no personal data transmission.
 
 3. **The Common Narrative Thread**  
-   Every professional career has an underlying "golden thread"—the core narrative of problem solving, leadership, and technical capability. Resume & Thread draws out this continuous narrative thread to highlight relevant accomplishments without fabricating falsehoods.
+   Every professional career has an underlying "golden thread", the core narrative of problem solving, leadership, and technical capability. Resume & Thread draws out this continuous narrative thread to highlight relevant accomplishments without fabricating falsehoods.
 
 ---
 
@@ -247,3 +247,8 @@ Resume-and-Thread/
 - [Local REST API Specification](docs/api/local-server-api.md)
 - [Component Specifications](docs/components/)
 - [Unified SemVer Platform Roadmap](docs/roadmap/unified-platform-roadmap.md)
+
+
+---
+
+<sub>Built by <a href="https://github.com/Inkesk-Dozing">@Inkesk-Dozing</a>. Also check out <a href="https://github.com/Inkesk-Dozing/LeetLogger">LeetLogger</a> and <a href="https://github.com/Inkesk-Dozing/entab-D">entab-D</a> for more local-first Chrome extensions.</sub>
